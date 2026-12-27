@@ -27,7 +27,7 @@
         "php": "8.3 - 8.6",
         "ext-pcntl": "*",
         "ext-posix": "*",
-        "rasuvaeff/context": "^0.3 || ^0.5"
+        "rasuvaeff/context": "^1.0"
     },
     "require-dev": {
         "ergebnis/composer-normalize": "^2.51",
